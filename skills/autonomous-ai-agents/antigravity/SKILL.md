@@ -1,6 +1,6 @@
 ---
 name: antigravity
-description: Inspect Antigravity (反重力) tasks, chats, local state.
+description: "Drive Antigravity (反重力): tasks, prompts, phone QR."
 version: 1.0.0
 author: Hermes Agent
 license: MIT
@@ -53,6 +53,10 @@ The user calls Google Antigravity "反重力". "看看反重力的任务" means:
 
 No CLI/HTTP endpoint accepts a chat prompt — drive the window with `computer_use`. Short version: `list_windows` → `capture` (find the composer at the bottom of the main pane) → set the prompt on the clipboard with PowerShell `Set-Clipboard` → `program` cell `click(700,735); key('ctrl+a'); key('ctrl+v'); wait(800); shot()` → verify the text landed → `key('Return')` → confirm a new `CASCADE_RUN_STATUS_RUNNING` row in `conversation_summaries.db`. Paste, don't `type()`, for Chinese text. Full recipe, coordinate spaces and gotchas: `references/send-prompt-ui.md`.
 
+## Phone remote control (QR pairing)
+
+"我要用手机连接电脑上的反重力 / 截图扫码连接界面给我": Settings (bottom-left gear) → 运行环境 → 远程控制 → toggle 「启用远程控制」 on → click the QR thumbnail → dialog 「在远程控制中打开」 → crop the large QR from the `computer_use` screenshot, upscale, add a white quiet zone, send with `MEDIA:`. The feature is off by default and the link is one-time (send the QR image, not the link text). Full recipe: `references/remote-control-qr.md`.
+
 ## Pitfalls
 
 - `last_modified_time` in `conversation_summaries` is UTC; file mtimes are local. Convert before quoting times to the user (this host is UTC+8).
@@ -67,4 +71,5 @@ No CLI/HTTP endpoint accepts a chat prompt — drive the window with `computer_u
 
 - `scripts/agy_tasks.py` — list recent Antigravity tasks / dump recent steps of one conversation.
 - `references/send-prompt-ui.md` — how to submit a prompt to the Antigravity window with `computer_use` (clipboard paste, coordinate spaces, send/verify).
+- `references/remote-control-qr.md` — enable remote control and hand the phone-pairing QR to the user.
 - App data lives under `~/.gemini/antigravity/` and the Electron shell state under `~/AppData/Roaming/Antigravity/`.

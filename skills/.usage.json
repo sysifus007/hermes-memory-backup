@@ -4,16 +4,16 @@
     "created_at": "2026-12-28T01:20:03.934772+00:00",
     "created_by": "agent",
     "first_seen_at": null,
-    "last_patched_at": "2026-12-28T15:20:02.565717+00:00",
-    "last_reused_patch_generation": 10,
-    "last_used_at": "2026-12-28T15:19:50.105506+00:00",
-    "last_viewed_at": "2026-12-28T15:19:50.101724+00:00",
-    "patch_count": 14,
-    "patch_generation": 14,
+    "last_patched_at": "2026-12-28T15:25:34.196359+00:00",
+    "last_reused_patch_generation": 14,
+    "last_used_at": "2026-12-28T15:25:07.044756+00:00",
+    "last_viewed_at": "2026-12-28T15:25:07.042773+00:00",
+    "patch_count": 18,
+    "patch_generation": 18,
     "pinned": false,
     "state": "active",
-    "use_count": 10,
-    "view_count": 10
+    "use_count": 12,
+    "view_count": 12
   },
   "computer-use": {
     "archived_at": null,
@@ -22,14 +22,14 @@
     "first_seen_at": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-28T15:14:01.688923+00:00",
-    "last_viewed_at": "2026-12-28T15:14:01.687110+00:00",
+    "last_used_at": "2026-12-28T15:25:37.768901+00:00",
+    "last_viewed_at": "2026-12-28T15:25:37.765821+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 1,
-    "view_count": 1
+    "use_count": 2,
+    "view_count": 2
   },
   "hermes-agent": {
     "archived_at": null,
@@ -38,14 +38,14 @@
     "first_seen_at": null,
     "last_patched_at": "2026-12-28T10:42:13.770923+00:00",
     "last_reused_patch_generation": 10,
-    "last_used_at": "2026-12-28T10:46:20.142078+00:00",
-    "last_viewed_at": "2026-12-28T10:46:20.140064+00:00",
+    "last_used_at": "2026-12-28T15:25:13.451507+00:00",
+    "last_viewed_at": "2026-12-28T15:25:13.447897+00:00",
     "patch_count": 10,
     "patch_generation": 10,
     "pinned": false,
     "state": "active",
-    "use_count": 19,
-    "view_count": 19
+    "use_count": 20,
+    "view_count": 20
   },
   "remote-access-check": {
     "archived_at": null,

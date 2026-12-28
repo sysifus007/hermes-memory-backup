@@ -25,21 +25,24 @@
       "schedule_display": "every 20m",
       "repeat": {
         "times": null,
-        "completed": 39
+        "completed": 45
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T09:14:18.387599+08:00",
-      "next_run_at": "2026-12-28T23:30:02.781740+08:00",
-      "last_run_at": "2026-12-28T23:10:02.781740+08:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-29T01:36:06.841908+08:00",
+      "last_run_at": "2026-12-29T01:16:06.841908+08:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 429: {\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-29 16:41:12 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"01a2bd41d7e8888b6bd347808ec8cf79\",\"resetAt\":1798533672,\"extra\":{\"resetAt\":1798533672}}",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "last_failure": null,
-      "failure_streak": 0,
+      "last_failure": {
+        "at": "2026-12-29T01:16:06.841908+08:00",
+        "detail": "RuntimeError: HTTP 429: {\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-29 16:41:12 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"01a2bd41d7e8888b6bd347808ec8cf79\",\"resetAt\":1798533672,\"extra\":{\"resetAt\":1798533672}}"
+      },
+      "failure_streak": 6,
       "deliver": "weixin",
       "origin": null,
       "enabled_toolsets": null,
@@ -50,15 +53,15 @@
       "wrap_response": false,
       "jitter_seconds": 60,
       "last_dispatch": {
-        "scheduled_at": "2026-12-28T23:09:45.008798+08:00",
-        "dispatched_at": "2026-12-28T23:09:55.533602+08:00",
-        "lateness_seconds": 10.5,
+        "scheduled_at": "2026-12-29T01:15:04.829286+08:00",
+        "dispatched_at": "2026-12-29T01:15:55.543852+08:00",
+        "lateness_seconds": 50.7,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_silent": true,
+      "last_run_silent": false,
       "canonical_completions": [
-        "17b251ef7eba404f80ea831431be25df"
+        "b005b5afbc334daeaed2f1fe2fb4610f"
       ]
     },
     {
@@ -258,21 +261,24 @@
       "schedule_display": "every 180m",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T18:21:13.711048+08:00",
-      "next_run_at": "2026-12-29T00:24:08.811049+08:00",
-      "last_run_at": "2026-12-28T21:24:08.811049+08:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-29T03:25:04.811599+08:00",
+      "last_run_at": "2026-12-29T00:25:04.811599+08:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 429: {\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-29 16:41:12 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"01a2bd41d7e8888b6bd347808ec8cf79\",\"resetAt\":1798533672,\"extra\":{\"resetAt\":1798533672}}",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "last_failure": null,
-      "failure_streak": 0,
+      "last_failure": {
+        "at": "2026-12-29T00:25:04.811599+08:00",
+        "detail": "RuntimeError: HTTP 429: {\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-29 16:41:12 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"01a2bd41d7e8888b6bd347808ec8cf79\",\"resetAt\":1798533672,\"extra\":{\"resetAt\":1798533672}}"
+      },
+      "failure_streak": 1,
       "deliver": "weixin",
       "origin": {
         "platform": "weixin",
@@ -289,17 +295,17 @@
       "jitter_seconds": 90,
       "wrap_response": false,
       "last_dispatch": {
-        "scheduled_at": "2026-12-28T21:23:10.603920+08:00",
-        "dispatched_at": "2026-12-28T21:23:55.554928+08:00",
-        "lateness_seconds": 45.0,
+        "scheduled_at": "2026-12-29T00:24:08.811049+08:00",
+        "dispatched_at": "2026-12-29T00:24:55.539041+08:00",
+        "lateness_seconds": 46.7,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_silent": true,
+      "last_run_silent": false,
       "canonical_completions": [
-        "d1f7445f4dc348bf90027f98878269f1"
+        "a57e47491bab4f36987abe3fd26e5c20"
       ]
     }
   ],
-  "updated_at": "2026-12-28T23:10:02.782383+08:00"
+  "updated_at": "2026-12-29T01:16:06.843365+08:00"
 }
