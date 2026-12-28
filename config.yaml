@@ -1,0 +1,37 @@
+model:
+  default: global:deepseek-v4.1-flash
+  provider: custom
+  base_url: http://127.0.0.1:7863/v1
+  api_key: "<REDACTED>"
+voice:
+  voice_chat_mode: chained
+_config_version: 61
+plugins:
+  enabled:
+    - google
+    - hermes-mobile-app-connector
+    - qqbot
+    - weixin
+  disabled: []
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+gateway:
+  service_install_choice: install
+_left_core_installed:
+  - weixin
+platforms:
+  weixin:
+    enabled: true
+    home_channel:
+      platform: weixin
+      chat_id: o9cq80_8MwgVLchBHLe3s8ZDPrtU@im.wechat
+      name: o9cq80_8MwgVLchBHLe3s8ZDPrtU@im.wechat
+      user_id: o9cq80_8MwgVLchBHLe3s8ZDPrtU@im.wechat
+onboarding:
+  seen:
+    busy_input_prompt: true
+display:
+  language: zh
