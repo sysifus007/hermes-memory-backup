@@ -35,3 +35,7 @@ onboarding:
     busy_input_prompt: true
 display:
   language: zh
+command_allowlist:
+  - cua:click:foreground
+  - cua:key:foreground
+  - cua:type:foreground

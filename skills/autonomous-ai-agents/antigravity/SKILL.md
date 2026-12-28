@@ -14,7 +14,7 @@ metadata:
 
 ## When to Use
 
-Use when the user asks what Antigravity ("反重力") tasks/chats exist, whether one is still running, what the latest one did, or asks to open ("打开反重力") the app. Read the answer from Antigravity's local SQLite stores, not from the UI.
+Use when the user asks what Antigravity ("反重力") tasks/chats exist, whether one is still running, what the latest one did, asks to open ("打开反重力") the app, or says to send something to it ("把这个发给反重力"). Read status from Antigravity's local SQLite stores, not from the UI; submit prompts through the desktop UI (see references/send-prompt-ui.md).
 
 The user calls Google Antigravity "反重力". "看看反重力的任务" means: list the tasks/conversations in the Antigravity IDE, their status, and what the latest one is doing.
 
@@ -49,6 +49,10 @@ The user calls Google Antigravity "反重力". "看看反重力的任务" means:
 - On launch a Windows Security Alert dialog (`Windows 安全中心警报`, `rundll32.exe`) may appear in the middle of the screen asking whether to allow `language_server.exe` / `Antigravity.exe` through the firewall. The user has cleared these processes (bidirectional Allow firewall rules exist), so do not click the dialog on their behalf — just tell them it is there. If a previous heartbeat session already reported such a dialog, the `rundll32.exe` process may still be alive; say so instead of re-discovering it.
 - `window_state.json` holds only the last saved geometry (`x,y,width,height,isMaximized`) — it is not evidence of what is currently on screen; only `computer_use` screenshots are.
 
+## Sending a prompt to Antigravity ("把这个发给反重力")
+
+No CLI/HTTP endpoint accepts a chat prompt — drive the window with `computer_use`. Short version: `list_windows` → `capture` (find the composer at the bottom of the main pane) → set the prompt on the clipboard with PowerShell `Set-Clipboard` → `program` cell `click(700,735); key('ctrl+a'); key('ctrl+v'); wait(800); shot()` → verify the text landed → `key('Return')` → confirm a new `CASCADE_RUN_STATUS_RUNNING` row in `conversation_summaries.db`. Paste, don't `type()`, for Chinese text. Full recipe, coordinate spaces and gotchas: `references/send-prompt-ui.md`.
+
 ## Pitfalls
 
 - `last_modified_time` in `conversation_summaries` is UTC; file mtimes are local. Convert before quoting times to the user (this host is UTC+8).
@@ -62,4 +66,5 @@ The user calls Google Antigravity "反重力". "看看反重力的任务" means:
 ## Support files
 
 - `scripts/agy_tasks.py` — list recent Antigravity tasks / dump recent steps of one conversation.
+- `references/send-prompt-ui.md` — how to submit a prompt to the Antigravity window with `computer_use` (clipboard paste, coordinate spaces, send/verify).
 - App data lives under `~/.gemini/antigravity/` and the Electron shell state under `~/AppData/Roaming/Antigravity/`.
