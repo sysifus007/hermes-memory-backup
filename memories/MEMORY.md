@@ -1,4 +1,4 @@
-Hermes home on this host is C:\Users\Administrator\AppData\Local\hermes (default profile); model global:deepseek-v4.1-flash via local proxy http://127.0.0.1:7863/v1, 1,000,000-token context window (default compression threshold 50% = 500K).
+Hermes home on this host is C:\Users\Administrator\AppData\Local\hermes (default profile); main chat model global:kimi-k3.1-pro, cron/auxiliary model global:hy4.1-flash via local proxy http://127.0.0.1:7863/v1 (compression threshold_tokens=100000).
 §
 Windows host BF-202604241735 (Win10 Pro 22H2 build 19045): Windows Defender disabled by policy (DisableAntiVirus=1) and Windows Update service (wuauserv) disabled — expect self-checks to flag both; no third-party AV found.
 §

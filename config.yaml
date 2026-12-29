@@ -1,5 +1,5 @@
 model:
-  default: global:deepseek-v4.1-flash
+  default: global:kimi-k3.1-pro
   provider: custom
   base_url: http://127.0.0.1:7863/v1
   api_key: "<REDACTED>"
@@ -39,3 +39,30 @@ command_allowlist:
   - cua:click:foreground
   - cua:key:foreground
   - cua:type:foreground
+cron:
+  model: global:hy4.1-flash
+auxiliary:
+  compression:
+    model: global:hy4.1-flash
+  title_generation:
+    model: global:hy4.1-flash
+  memory_query_rewrite:
+    model: global:hy4.1-flash
+  background_review:
+    model: global:hy4.1-flash
+  curator:
+    model: global:hy4.1-flash
+  approval:
+    model: global:hy4.1-flash
+  review:
+    model: global:hy4.1-flash
+  monitor:
+    model: global:hy4.1-flash
+  vision:
+    model: global:hy4.1-flash
+compression:
+  threshold_tokens: 100000
+  proactive_prune_tokens: 15000
+  proactive_prune_min_result_chars: 200
+  proactive_prune_min_reclaim_tokens: 500
+  protect_last_n: 6
