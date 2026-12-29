@@ -5,15 +5,15 @@
     "created_by": "agent",
     "first_seen_at": null,
     "last_patched_at": "2026-12-28T15:25:34.196359+00:00",
-    "last_reused_patch_generation": 14,
-    "last_used_at": "2026-12-28T15:25:07.044756+00:00",
-    "last_viewed_at": "2026-12-28T15:25:07.042773+00:00",
+    "last_reused_patch_generation": 18,
+    "last_used_at": "2026-12-29T08:20:42.544309+00:00",
+    "last_viewed_at": "2026-12-29T08:20:42.542584+00:00",
     "patch_count": 18,
     "patch_generation": 18,
     "pinned": false,
     "state": "active",
-    "use_count": 12,
-    "view_count": 12
+    "use_count": 13,
+    "view_count": 13
   },
   "computer-use": {
     "archived_at": null,
