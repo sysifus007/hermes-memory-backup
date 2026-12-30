@@ -102,13 +102,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-12-28T10:46:54.807393+00:00",
     "last_reused_patch_generation": 1,
-    "last_used_at": "2026-12-30T00:30:33.383574+00:00",
-    "last_viewed_at": "2026-12-30T00:30:33.381728+00:00",
+    "last_used_at": "2026-12-30T03:42:22.268804+00:00",
+    "last_viewed_at": "2026-12-30T03:42:22.264291+00:00",
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
     "state": "active",
-    "use_count": 2,
-    "view_count": 2
+    "use_count": 3,
+    "view_count": 3
   }
 }
