@@ -25,15 +25,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 116
+        "completed": 118
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T09:14:18.387599+08:00",
-      "next_run_at": "2026-12-31T12:09:50.043620+08:00",
-      "last_run_at": "2026-12-31T11:09:50.043620+08:00",
+      "next_run_at": "2026-12-31T14:13:34.853706+08:00",
+      "last_run_at": "2026-12-31T13:13:34.853706+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -53,15 +53,15 @@
       "wrap_response": false,
       "jitter_seconds": 60,
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T11:09:10.203072+08:00",
-        "dispatched_at": "2026-12-31T11:09:16.661926+08:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-12-31T13:10:52.057343+08:00",
+        "dispatched_at": "2026-12-31T13:11:16.670679+08:00",
+        "lateness_seconds": 24.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "last_run_silent": true,
       "canonical_completions": [
-        "fa6a50cf852e43de8b528a435e4b5015"
+        "b8c2d8615c3c457d9c4a9e7e539e3cd4"
       ]
     },
     {
@@ -281,15 +281,15 @@
       "schedule_display": "every 180m",
       "repeat": {
         "times": null,
-        "completed": 21
+        "completed": 22
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T18:21:13.711048+08:00",
-      "next_run_at": "2026-12-31T12:43:46.031575+08:00",
-      "last_run_at": "2026-12-31T09:43:46.031575+08:00",
+      "next_run_at": "2026-12-31T15:44:44.005398+08:00",
+      "last_run_at": "2026-12-31T12:44:44.005398+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -315,17 +315,17 @@
       "jitter_seconds": 90,
       "wrap_response": false,
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T09:42:33.977630+08:00",
-        "dispatched_at": "2026-12-31T09:43:16.651282+08:00",
-        "lateness_seconds": 42.7,
+        "scheduled_at": "2026-12-31T12:43:46.031575+08:00",
+        "dispatched_at": "2026-12-31T12:44:16.652591+08:00",
+        "lateness_seconds": 30.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "last_run_silent": true,
       "canonical_completions": [
-        "2465edd80c8543fa92137b3c54a21f31"
+        "65f4732bce0e4f4c9f315a89a530bf4c"
       ]
     }
   ],
-  "updated_at": "2026-12-31T11:09:50.044929+08:00"
+  "updated_at": "2026-12-31T13:13:34.854955+08:00"
 }
