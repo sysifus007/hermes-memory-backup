@@ -25,15 +25,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 112
+        "completed": 114
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T09:14:18.387599+08:00",
-      "next_run_at": "2026-12-31T08:05:21.929645+08:00",
-      "last_run_at": "2026-12-31T07:05:21.929645+08:00",
+      "next_run_at": "2026-12-31T10:08:06.108346+08:00",
+      "last_run_at": "2026-12-31T09:08:06.108346+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -53,15 +53,15 @@
       "wrap_response": false,
       "jitter_seconds": 60,
       "last_dispatch": {
-        "scheduled_at": "2026-12-31T07:04:21.905905+08:00",
-        "dispatched_at": "2026-12-31T07:05:16.663352+08:00",
-        "lateness_seconds": 54.8,
+        "scheduled_at": "2026-12-31T09:06:39.969978+08:00",
+        "dispatched_at": "2026-12-31T09:07:16.663518+08:00",
+        "lateness_seconds": 36.7,
         "kind": "on_time"
       },
       "fire_claim": null,
       "last_run_silent": true,
       "canonical_completions": [
-        "5e4162cfa025477c8f134f6ee46434cf"
+        "bca7c13462f54300a7fc7d519dc3e151"
       ]
     },
     {
@@ -89,18 +89,18 @@
       "schedule_display": "30 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 2
+        "completed": 3
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-28T09:17:29.659348+08:00",
-      "next_run_at": "2026-12-31T08:30:00+08:00",
-      "last_run_at": "2026-12-30T08:30:42.006942+08:00",
-      "last_status": "ok",
+      "next_run_at": "2027-01-01T08:30:00+08:00",
+      "last_run_at": "2026-12-31T08:30:46.027168+08:00",
+      "last_status": "delivery_failed",
       "last_error": null,
-      "last_delivery_error": null,
+      "last_delivery_error": "live adapter send failed: iLink sendmessage session not ready: ret=-2 errcode=None errmsg=prepare failed — the user must send the bot a message first (or re-pair); live adapter delivery to weixin:o9cq80_8MwgVLchBHLe3s8ZDPrtU@im.wechat failed: iLink sendmessage session not ready: ret=-2 errcode=None errmsg=prepare failed — the user must send the bot a message first (or re-pair); delivery error: Weixin send failed: iLink sendmessage session not ready: ret=-2 errcode=None errmsg=prepare failed — the user must send the bot a message first (or re-pair) (target weixin:o9cq80_8MwgVLchBHLe3s8ZDPrtU@im.wechat)",
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-29T08:31:04.798112+08:00",
@@ -116,16 +116,18 @@
       "timezone": "Asia/Shanghai",
       "wrap_response": false,
       "last_dispatch": {
-        "scheduled_at": "2026-12-30T08:30:00+08:00",
-        "dispatched_at": "2026-12-30T08:30:16.659984+08:00",
+        "scheduled_at": "2026-12-31T08:30:00+08:00",
+        "dispatched_at": "2026-12-31T08:30:16.658195+08:00",
         "lateness_seconds": 16.7,
         "kind": "on_time"
       },
       "fire_claim": null,
       "last_run_silent": false,
       "canonical_completions": [
-        "332cf47f91a6423eaa03b382f5c79a7d"
-      ]
+        "608545acd57042dda9ad9ae24b579389"
+      ],
+      "last_delivery_reached_none": true,
+      "last_delivery_reached_none_execution_id": "608545acd57042dda9ad9ae24b579389"
     },
     {
       "id": "2b7687857808",
@@ -325,5 +327,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-31T07:05:21.930917+08:00"
+  "updated_at": "2026-12-31T09:08:06.109613+08:00"
 }

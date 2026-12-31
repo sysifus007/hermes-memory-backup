@@ -8,6 +8,6 @@ Windows host BF-202604241735 (Win10 Pro 22H2 build 19045): Windows Defender disa
 §
 所有 cron 任务（proactive-heartbeat、早安/晚间复盘等）在独立的 local-<hash> 会话运行，消息不在微信主会话上下文中；查看需 session_search 或查 state.db 的 messages 表（按 session_id 过滤）。
 §
-WorkBuddy 反代 wb2api.exe 运行在 127.0.0.1:7863；截至 12-30 19:24 余额 673/775 积分（当天 205 次请求、17 次报错、752 万 tokens、缓存命中 84%），其中 223 分于 2026-12-31 13:15 到期；该模型每笔 credit=0.0000，面板“今日消耗积分”显示 0，余额主要靠每日签到 +25 涨。
+WorkBuddy 反代 wb2api.exe 运行在 127.0.0.1:7863；截至 12-31 08:30 余额 676/900 积分，其中 151 分于 2026-12-31 13:15 到期；该模型每笔 credit=0.0000，面板“今日消耗积分”显示 0，余额主要靠每日签到 +25 涨。
 §
 微信通道：iLink 会话 context token 在约 24 小时无用户主动发消息后会过期，随后 cron 主动外发报 `iLink sendmessage session not ready: ret=-2`（需用户先给机器人发一条消息或重新配对才能恢复推送）；12-30 21:30 早睡提醒因此未送达。
