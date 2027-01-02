@@ -39,6 +39,7 @@ command_allowlist:
   - cua:click:foreground
   - cua:key:foreground
   - cua:type:foreground
+  - script execution via -e/-c flag
 cron:
   model: global:hy4.1-flash
 auxiliary:

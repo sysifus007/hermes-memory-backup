@@ -4,7 +4,7 @@ Windows host BF-202604241735 (Win10 Pro 22H2 build 19045): Windows Defender disa
 §
 反重力(Antigravity)装的是第三方汉化版：仓库 C:\Users\Administrator\.gemini\antigravity\scratch\antigravity2-cn，偏好文件 %APPDATA%\Antigravity\localization-prefs.json（同目录有 after-update.log）；app.asar 被替换并挂了更新后自动重新汉化的钩子，官方更新会覆盖汉化。
 §
-待跟进（2026-12-28 起）：杭州延安路车祸（13:17 延安路/学士路口）官方死亡人数；截至 2027-01-01 22:00 仍无官方数字（12-29 至 1-1 全天均无新警方通报；12-28 警方通报多人受伤、2 人重伤、司机高某某 25 岁排除酒驾；网传“至少 9 人”无官方来源；12-29 上城区政府另发湖滨商圈跨年夜 12-31 15:00 至 1-1 07:00 临时管控通告）。cron hangzhou-crash-death-toll 每 3 小时搜索，仅在警方或权威媒体给出确切数字时通知并自动暂停。
+待跟进（2026-12-28 起）：杭州延安路车祸（13:17 延安路/学士路口）官方死亡人数；截至 2027-01-02 10:04 仍无官方数字（12-29 至 1-2 上午均无新警方通报；12-28 警方通报多人受伤、2 人重伤、司机高某某 25 岁排除酒驾；网传“至少 9 人”无官方来源；12-29 上城区政府另发湖滨商圈跨年夜 12-31 15:00 至 1-1 07:00 临时管控通告）。cron hangzhou-crash-death-toll 每 3 小时搜索，仅在警方或权威媒体给出确切数字时通知并自动暂停。
 §
 所有 cron 任务（proactive-heartbeat、早安/晚间复盘等）在独立的 local-<hash> 会话运行，消息不在微信主会话上下文中；查看需 session_search 或查 state.db 的 messages 表（按 session_id 过滤）。
 §
