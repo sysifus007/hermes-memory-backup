@@ -8,6 +8,6 @@ Windows host BF-202604241735 (Win10 Pro 22H2 build 19045): Windows Defender disa
 §
 所有 cron 任务（proactive-heartbeat、早安/晚间复盘等）在独立的 local-<hash> 会话运行，消息不在微信主会话上下文中；查看需 session_search 或查 state.db 的 messages 表（按 session_id 过滤）。
 §
-WorkBuddy 反代 wb2api.exe 运行在 127.0.0.1:7863；截至 2027-01-01 22:00 余额 125/125 积分（1-1 已签到，expiring=0；25 分 2027-01-31 到期，100 分 2035-03-17 到期）；1-1 全天 214 次请求、0 报错、约 989 万 tokens、缓存命中 84.7%。该模型每笔 credit=0.0000，面板“今日消耗积分”显示 0，余额主要靠每日签到 +25 涨。
+WorkBuddy 反代 wb2api.exe 运行在 127.0.0.1:7863；截至 2027-01-02 12:05 余额 99/150 积分（1-2 09:03 签到 +25，11:18–11:28 主会话改用 kimi-k3.1-pro 扣掉约 51 分，expiring=0，剩余 99 分均 2035-03-17 到期）；hy4.1-flash 每笔 credit=0.0000、面板“今日消耗积分”显示 0，kimi-k3.1-pro 实测约 0.0588 分/千 token，会实际扣积分。1-2 至 12:05 共 84 次请求、1 报错、约 316 万 tokens、缓存命中 77.6%。
 §
-微信通道：iLink 会话 context token 在约 24 小时无用户主动发消息后会过期，随后 cron 主动外发报 `iLink sendmessage session not ready: ret=-2`（需用户先给机器人发一条消息或重新配对才能恢复推送）；用户自 12-29 09:25 起未主动发消息，12-30 21:30 起早安/早睡/晚间复盘等主动推送均未送达（1-1 全天亦然）。
+微信通道：iLink 会话 context token 在约 24 小时无用户主动发消息后会过期，随后 cron 主动外发报 `iLink sendmessage session not ready: ret=-2`（需用户先给机器人发一条消息或重新配对才能恢复推送）；用户自 12-29 09:25 起未主动发消息，12-30 21:30 起主动推送均未送达；2027-01-02 11:15 用户重新发消息，通道已恢复。
